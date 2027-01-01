@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Capes Studio – Counting Songs, Brain Breaks & Free Worksheets for Kids</title>
+<meta name="description" content="Counting songs and brain breaks for PreK–2nd grade, free printable math worksheets, online coloring pages and superhero coloring books. For parents and teachers.">
+<link rel="canonical" href="https://tinycapesstudio.github.io/">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tinycapesstudio.github.io/">
+<meta property="og:title" content="Tiny Capes Studio – songs, brain breaks & free worksheets">
+<meta property="og:description" content="Jump, count and learn with four little superheroes. For parents and teachers of PreK–2nd grade.">
+<meta property="og:image" content="https://tinycapesstudio.github.io/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Fredoka;src:url(Fredoka.ttf);font-weight:300 700;font-display:swap}
+:root{--ink:#1b2250;--red:#d62f3d;--sun:#ffd43b;--sky:#dff1ff;--plum:#5b2a9d;--line:#1b225022}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font:400 18px/1.5 Fredoka,system-ui,sans-serif}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(38px,6.2vw,68px);letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:20px;font-weight:600;line-height:1.25}
+p{margin:0;max-width:60ch}
+.hero{background:var(--sky)}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:0}
+.brand{font-weight:600;color:var(--red);font-size:20px;margin-bottom:14px}
+.hero p.lead{font-size:21px;margin:18px 0 26px;max-width:34ch}
+.hero img{width:100%;height:520px;object-fit:cover;object-position:50% 45%;border-radius:36px 36px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--ink);color:#fff}
+.btn.red{background:var(--red)}.btn.sun{background:var(--sun);color:var(--ink)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:hover{filter:brightness(1.1)}
+a:focus-visible{outline:4px solid var(--sun);outline-offset:3px;border-radius:12px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:64px 0}
+section p.sub{margin:10px 0 28px;font-size:19px}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{text-decoration:none;display:block}
+.card .pic{border-radius:20px;overflow:hidden;border:2px solid var(--line);margin-bottom:12px;position:relative}
+.card .pic img{width:100%;transition:transform .25s}
+.card:hover img{transform:scale(1.03)}
+.card:hover h3{text-decoration:underline}
+.card small{display:block;font-size:16px;margin-top:4px;color:#4a5180}
+.play:after{content:"";position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19v26l22-13z' fill='%23fff'/%3E%3C/svg%3E")}
+.club{margin-top:36px;background:var(--sun);border-radius:28px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.color{background:var(--sky)}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.split img{border-radius:28px;width:100%;height:400px;object-fit:cover;object-position:50% 12%}
+.split p{margin:14px 0 24px}
+.shops{margin-top:36px;border-top:2px solid var(--line)}
+.shops a{display:grid;grid-template-columns:240px 1fr auto;gap:16px;align-items:center;padding:18px 4px;border-bottom:2px solid var(--line);text-decoration:none}
+.shops a:hover b{text-decoration:underline}
+.shops b{font-size:20px;font-weight:600}
+.give{background:var(--plum);color:#fff}
+.give .split{grid-template-columns:1.2fr .8fr}
+footer{padding:40px 0 48px;font-size:16px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:18px}
+footer nav a{padding:8px 0;font-weight:600}
+@media(max-width:820px){
+ .hero .w,.split,.give .split{grid-template-columns:1fr;gap:28px}
+ .hero img{height:380px}.split img{height:320px}
+ .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ section{padding:48px 0}
+ .shops a{grid-template-columns:1fr auto}.shops span{grid-column:1/-1;grid-row:2}
+}
+@media(max-width:520px){.songs{grid-template-columns:1fr}.books{gap:12px}.books h3{font-size:16px}.books small{font-size:14px}.club{padding:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+ <div>
+  <div class="brand">Tiny Capes Studio</div>
+  <h1>Jump, count and learn with little superheroes</h1>
+  <p class="lead">Songs, brain breaks and free worksheets for PreK to 2nd grade. This page is for parents and teachers.</p>
+  <div class="row"><a class="btn red" href="https://www.youtube.com/@TinyCapesStudio">Watch on YouTube</a><a class="btn line" href="#free">Get free worksheets</a></div>
+ </div>
+ <img src="hero.jpg" width="928" height="1250" alt="Zara, Benny and Luna, three little superheroes, jumping on a rooftop playground">
+</div></header>
+<main>
+<section id="songs"><div class="w">
+ <h2>Songs that get kids moving</h2>
+ <p class="sub">Each one is under a minute. Use it between lessons, before homework or on a rainy day.</p>
+ <div class="grid g3 songs">
+  <a class="card" href="https://www.youtube.com/shorts/i3SQgNrMmY8"><div class="pic play"><img src="song1.jpg" width="640" height="359" alt=""></div><h3>Counting Song: Jump to 10</h3></a>
+  <a class="card" href="https://www.youtube.com/shorts/SLFcYmKCc7k"><div class="pic play"><img src="song2.jpg" width="640" height="359" alt=""></div><h3>Jump and Count at the Park</h3></a>
+  <a class="card" href="https://www.youtube.com/shorts/QdmsMQrX_lc"><div class="pic play"><img src="song3.jpg" width="640" height="359" alt=""></div><h3>New Year Wiggle & Count to 10</h3></a>
+ </div>
+</div></section>
+
+<section id="free" style="padding-top:0"><div class="w">
+ <h2>Free worksheets to go with them</h2>
+ <p class="sub">Print and go. They download from our Teachers Pay Teachers store with a free account.</p>
+ <div class="grid g4">
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18536323"><div class="pic"><img src="count120.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Counting to 120</h3><small>8 pages, K–1</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18511983"><div class="pic"><img src="add10.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Addition Within 10</h3><small>9 pages, K–1</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18511993"><div class="pic"><img src="bonds.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Number Bonds</h3><small>9 pages, K–1</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18585184"><div class="pic"><img src="abctrace.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Alphabet & Number Tracing</h3><small>8 pages, PreK–1</small></a>
+ </div>
+ <div class="club"><div><h3 style="font-size:26px">New freebies by email</h3><p>Join the Freebie Club and get free classroom printables every month.</p></div><a class="btn" href="https://tinycapes-freebies.subscribepage.io">Join the club</a></div>
+</div></section>
+
+<section class="color"><div class="w split">
+ <img src="park.jpg" width="620" height="822" loading="lazy" alt="Luna and Tiko the robot clapping in a park">
+ <div><h2>Color the heroes online</h2><p>Kids tap a space and it fills with color. It is free, works on a phone or tablet, and needs no sign-up. You can print the finished page.</p><a class="btn" href="https://tinycapesstudio.github.io/tiny-capes-color/">Start coloring</a></div>
+</div></section>
+
+<section id="shop"><div class="w">
+ <h2>Books and printables</h2>
+ <p class="sub">Coloring books with big, easy pages and thick lines, for ages 4–8.</p>
+ <div class="grid g3 books">
+  <a class="card" href="https://www.amazon.com/dp/B0HY5P9BFZ"><div class="pic"><img src="valentine.jpg" width="440" height="577" loading="lazy" alt=""></div><h3>Valentine's Day Coloring Book</h3><small>Paperback on Amazon</small></a>
+  <a class="card" href="https://www.amazon.com/dp/B0HW73L4RS"><div class="pic"><img src="space.jpg" width="440" height="577" loading="lazy" alt=""></div><h3>Space Coloring Book</h3><small>Paperback on Amazon</small></a>
+  <a class="card" href="https://www.amazon.com/dp/B0HY5VKGJJ"><div class="pic"><img src="ramadan.jpg" width="440" height="577" loading="lazy" alt=""></div><h3>Ramadan & Eid Coloring Book</h3><small>Paperback on Amazon</small></a>
+ </div>
+ <div class="shops">
+  <a href="https://www.teacherspayteachers.com/store/tiny-capes-studio"><b>Teachers Pay Teachers</b><span>Math, phonics and morning work for the classroom</span><i aria-hidden="true">→</i></a>
+  <a href="https://www.etsy.com/shop/TinyCapesStudio"><b>Etsy</b><span>Printable coloring and activity books to download</span><i aria-hidden="true">→</i></a>
+  <a href="https://ko-fi.com/tinycapesstudio/shop"><b>Ko-fi shop</b><span>Superhero coloring books as PDF</span><i aria-hidden="true">→</i></a>
+ </div>
+</div></section>
+
+<section class="give"><div class="w split">
+ <div><h2>Help us make the next song</h2><p>The songs are free to watch. If your class or family enjoys them, a small tip on Ko-fi helps us make more.</p><a class="btn sun" href="https://ko-fi.com/tinycapesstudio">Support us on Ko-fi</a></div>
+ <img src="party.jpg" width="760" height="760" loading="lazy" alt="All four heroes celebrating on a stage with confetti">
+</div></section>
+</main>
+<footer><div class="w">
+ <nav aria-label="Follow us"><a href="https://www.youtube.com/@TinyCapesStudio">YouTube</a><a href="https://www.instagram.com/tiny.capes.studio/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597327499959">Facebook</a><a href="https://www.tiktok.com/@tiny.capes.studio">TikTok</a><a href="https://www.pinterest.com/tinycapesstudio/">Pinterest</a></nav>
+ <p>Like a song? Follow us, leave a like, and tell us in a comment which one to make next.</p>
+ <p style="margin-top:14px">© 2027 Tiny Capes Studio. Questions: <a href="mailto:tinycapesstudio@gmail.com">tinycapesstudio@gmail.com</a>. This page sets no cookies and collects no information.</p>
+</div></footer>
+</body></html>
