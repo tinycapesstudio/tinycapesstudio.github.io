@@ -29,6 +29,7 @@ h3{font-size:20px;font-weight:600;line-height:1.25}
 p{margin:0;max-width:60ch}
 .hero{background:var(--sky)}
 .hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:0}
+.hero .w>div{padding-bottom:40px}
 .brand{font-weight:600;color:var(--red);font-size:20px;margin-bottom:14px}
 .hero p.lead{font-size:21px;margin:18px 0 26px;max-width:34ch}
 .hero img{width:100%;height:520px;object-fit:cover;object-position:50% 45%;border-radius:36px 36px 0 0}
@@ -58,6 +59,7 @@ section p.sub{margin:10px 0 28px;font-size:19px}
 .shops a{display:grid;grid-template-columns:240px 1fr auto;gap:16px;align-items:center;padding:18px 4px;border-bottom:2px solid var(--line);text-decoration:none}
 .shops a:hover b{text-decoration:underline}
 .shops b{font-size:20px;font-weight:600}
+.next{margin-top:64px}
 .give{background:var(--plum);color:#fff}
 .give .split{grid-template-columns:1.2fr .8fr}
 footer{padding:40px 0 48px;font-size:16px}
@@ -65,7 +67,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:18px}
 footer nav a{padding:8px 0;font-weight:600}
 @media(max-width:820px){
  .hero .w,.split,.give .split{grid-template-columns:1fr;gap:28px}
- .hero img{height:380px}.split img{height:320px}
+ .hero .w>div{padding-bottom:0}.hero img{height:380px}.split img{height:320px}
  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
  section{padding:48px 0}
  .shops a{grid-template-columns:1fr auto}.shops span{grid-column:1/-1;grid-row:2}
@@ -80,7 +82,7 @@ footer nav a{padding:8px 0;font-weight:600}
   <div class="brand">Tiny Capes Studio</div>
   <h1>Jump, count and learn with little superheroes</h1>
   <p class="lead">Songs, brain breaks and free worksheets for PreK to 2nd grade. This page is for parents and teachers.</p>
-  <div class="row"><a class="btn red" href="https://www.youtube.com/@TinyCapesStudio">Watch on YouTube</a><a class="btn line" href="#free">Get free worksheets</a></div>
+  <div class="row"><a class="btn red" href="https://www.youtube.com/@TinyCapesStudio">Watch on YouTube</a><a class="btn line" href="#free">Get free worksheets</a><a class="btn line" href="#shop">Shop</a><a class="btn line" href="#links">All our links</a></div>
  </div>
  <img src="hero.jpg" width="928" height="1250" alt="Zara, Benny and Luna, three little superheroes, jumping on a rooftop playground">
 </div></header>
@@ -113,18 +115,48 @@ footer nav a{padding:8px 0;font-weight:600}
 </div></section>
 
 <section id="shop"><div class="w">
- <h2>Books and printables</h2>
- <p class="sub">Coloring books with big, easy pages and thick lines, for ages 4–8.</p>
+ <h2>For your classroom</h2>
+ <p class="sub">Print-and-go packs on Teachers Pay Teachers.</p>
+ <div class="grid g4">
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18510666"><div class="pic"><img src="p_jan.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>January Morning Work</h3><small>Kindergarten, print or Google Slides</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18510686"><div class="pic"><img src="p_feb.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>February Morning Work</h3><small>Kindergarten, print or Google Slides</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18510468"><div class="pic"><img src="p_100.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>100th Day Math Puzzles</h3><small>Add and subtract, K–2</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18508070"><div class="pic"><img src="p_val.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Valentine’s Day Math Puzzles</h3><small>Add and subtract, K–2</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18539264"><div class="pic"><img src="p_win.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Winter Color by Code Math</h3><small>Mystery pictures, K–2</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18510744"><div class="pic"><img src="p_add.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Addition Within 10</h3><small>Ten frames and number bonds, K–1</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18510403"><div class="pic"><img src="p_calm.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Size of the Problem</h3><small>Calm-down cards and posters, PreK–2</small></a>
+  <a class="card" href="https://www.teacherspayteachers.com/Product/18510338"><div class="pic"><img src="p_friend.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Friendship Skills</h3><small>Posters and scenario cards, PreK–2</small></a>
+ </div>
+ <h2 class="next">For home and parties</h2>
+ <p class="sub">Instant downloads from our Etsy shop.</p>
+ <div class="grid g4">
+  <a class="card" href="https://www.etsy.com/listing/4624274174"><div class="pic"><img src="e_val.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Valentine Activities</h3><small>Mazes, bingo, I Spy and coloring</small></a>
+  <a class="card" href="https://www.etsy.com/listing/4625651365"><div class="pic"><img src="e_100.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>100th Day of School Kit</h3><small>Editable crowns and certificates</small></a>
+  <a class="card" href="https://www.etsy.com/listing/4646004167"><div class="pic"><img src="e_dino.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Dinosaur Birthday Party Kit</h3><small>Editable invitation, games and decor</small></a>
+  <a class="card" href="https://www.etsy.com/listing/4645994240"><div class="pic"><img src="e_app.jpg" width="480" height="480" loading="lazy" alt=""></div><h3>Kids Coloring App</h3><small>Tap to color on a tablet</small></a>
+ </div>
+ <h2 class="next">Coloring books</h2>
+ <p class="sub">Big, easy pages with thick lines, for ages 4–8.</p>
  <div class="grid g3 books">
   <a class="card" href="https://www.amazon.com/dp/B0HY5P9BFZ"><div class="pic"><img src="valentine.jpg" width="440" height="577" loading="lazy" alt=""></div><h3>Valentine's Day Coloring Book</h3><small>Paperback on Amazon</small></a>
   <a class="card" href="https://www.amazon.com/dp/B0HW73L4RS"><div class="pic"><img src="space.jpg" width="440" height="577" loading="lazy" alt=""></div><h3>Space Coloring Book</h3><small>Paperback on Amazon</small></a>
   <a class="card" href="https://www.amazon.com/dp/B0HY5VKGJJ"><div class="pic"><img src="ramadan.jpg" width="440" height="577" loading="lazy" alt=""></div><h3>Ramadan & Eid Coloring Book</h3><small>Paperback on Amazon</small></a>
  </div>
+</div></section>
+
+<section id="links" style="padding-top:0"><div class="w">
+ <h2>Find us everywhere</h2>
  <div class="shops">
   <a href="https://www.teacherspayteachers.com/store/tiny-capes-studio"><b>Teachers Pay Teachers</b><span>Math, phonics and morning work for the classroom</span><i aria-hidden="true">→</i></a>
-  <a href="https://www.etsy.com/shop/TinyCapesStudio"><b>Etsy</b><span>Printable coloring and activity books to download</span><i aria-hidden="true">→</i></a>
+  <a href="https://www.etsy.com/shop/TinyCapesStudio"><b>Etsy</b><span>Printable activity books, party kits and coloring pages</span><i aria-hidden="true">→</i></a>
+  <a href="https://www.amazon.com/dp/B0HY5P9BFZ"><b>Amazon</b><span>Paperback coloring books, starting with Valentine’s Day</span><i aria-hidden="true">→</i></a>
+  <a href="https://www.tes.com/teaching-resources/shop/tiny-cape"><b>TES</b><span>Classroom resources for the UK</span><i aria-hidden="true">→</i></a>
+  <a href="https://eduki.com/de/autor/5178492/tiny-capes-studio-1"><b>eduki</b><span>Unterrichtsmaterial auf Deutsch</span><i aria-hidden="true">→</i></a>
   <a href="https://ko-fi.com/tinycapesstudio/shop"><b>Ko-fi shop</b><span>Superhero coloring books as PDF</span><i aria-hidden="true">→</i></a>
+  <a href="https://www.fiverr.com/tinycapesstudio"><b>Fiverr</b><span>Custom worksheets and coloring pages made for you</span><i aria-hidden="true">→</i></a>
  </div>
+ <h3 style="margin:36px 0 14px;font-size:24px">Follow for new songs and ideas</h3>
+ <div class="row"><a class="btn line" href="https://www.youtube.com/@TinyCapesStudio">YouTube</a><a class="btn line" href="https://www.instagram.com/tiny.capes.studio/">Instagram</a><a class="btn line" href="https://www.facebook.com/profile.php?id=61597327499959">Facebook</a><a class="btn line" href="https://www.tiktok.com/@tiny.capes.studio">TikTok</a><a class="btn line" href="https://www.pinterest.com/tinycapesstudio/">Pinterest</a></div>
 </div></section>
 
 <section class="give"><div class="w split">
@@ -133,7 +165,7 @@ footer nav a{padding:8px 0;font-weight:600}
 </div></section>
 </main>
 <footer><div class="w">
- <nav aria-label="Follow us"><a href="https://www.youtube.com/@TinyCapesStudio">YouTube</a><a href="https://www.instagram.com/tiny.capes.studio/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597327499959">Facebook</a><a href="https://www.tiktok.com/@tiny.capes.studio">TikTok</a><a href="https://www.pinterest.com/tinycapesstudio/">Pinterest</a></nav>
+ <nav aria-label="Social links"><a href="https://www.youtube.com/@TinyCapesStudio">YouTube</a><a href="https://www.instagram.com/tiny.capes.studio/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597327499959">Facebook</a><a href="https://www.tiktok.com/@tiny.capes.studio">TikTok</a><a href="https://www.pinterest.com/tinycapesstudio/">Pinterest</a></nav>
  <p>Like a song? Follow us, leave a like, and tell us in a comment which one to make next.</p>
  <p style="margin-top:14px">© 2027 Tiny Capes Studio. Questions: <a href="mailto:tinycapesstudio@gmail.com">tinycapesstudio@gmail.com</a>. This page sets no cookies and collects no information.</p>
 </div></footer>
